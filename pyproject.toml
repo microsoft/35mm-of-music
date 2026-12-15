@@ -1,0 +1,18 @@
+# Copyright (c) Microsoft Corporation.
+# Licensed under the MIT License.
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "35mm-of-music"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = {file = "LICENSE.txt"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+asa_35mm_of_music = ["melodies/*.mid", "melodies/*.notes", "melodies/*.json", "config/*.json"]

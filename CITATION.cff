@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this toolbox, please cite the accompanying manuscript submitted to arXiv."
+title: "35 Millimeters of Music"
+type: software
+authors:
+  - given-names: Dimitra
+    family-names: Emmanouilidou
+  - given-names: Robert
+    family-names: Gordon
+repository-code: "https://github.com/microsoft/35mm-of-music"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "35 Millimeters of Music: A configurable audiovisual toolbox for teaching cochlear tonotopy and nonlinearity"
+  authors:
+    - given-names: Dimitra
+      family-names: Emmanouilidou
+    - given-names: Robert
+      family-names: Gordon
+  notes: "Submitted to arXiv."

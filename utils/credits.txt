@@ -1,0 +1,18 @@
+35 Millimeters of Music
+Created by Dimitra Emmanouilidou & Rob Gordon · https://github.com/microsoft/35mm-of-music
+
+─── Cochlear Geometry ───
+
+─── Tonotopic Axis ───
+
+─── Hair Cells ───
+
+─── Tuning Curves ───
+
+─── Piano Keyboard ───
+
+─── Piano Synthesis ───
+
+─── Technical Stack ───
+
+─── Fun Facts ───

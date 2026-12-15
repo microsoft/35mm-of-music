@@ -1,0 +1,9 @@
+# 35 Millimeters of Music - Rendering dependencies
+numpy>=1.21.0
+matplotlib>=3.5.0
+scipy>=1.7.0
+seaborn>=0.11.0
+
+pillow>=8.0.0
+
+# Install FFmpeg and FFprobe separately for video rendering.

@@ -1,0 +1,5 @@
+# Voiceover generation (optional, not needed to render the animation itself)
+edge-tts>=6.1.0
+pydub>=0.25.1
+# pydub imports the stdlib audioop module, which Python 3.13 removed.
+audioop-lts; python_version >= "3.13"

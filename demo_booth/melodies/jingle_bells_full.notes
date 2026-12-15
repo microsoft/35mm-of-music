@@ -1,0 +1,112 @@
+# Jingle Bells (J. L. Pierpont, 1857; public domain): full verse + full chorus.
+# Same key, octave and tempo as the bundled jingle_bells.mid (quarter note = 480 ms).
+# Durations: eighth 240 ms, quarter 480 ms, half 960 ms, dotted half 1440 ms, whole 1920 ms.
+40,440
+
+# Verse: "Dashing through the snow, in a one-horse open sleigh"
+G3
+E4
+D4
+C4
+G3,40,1400
+G3,20,220
+G3,20,220
+G3
+E4
+D4
+C4
+A3,40,1880
+# "O'er the fields we go, laughing all the way"
+A3
+F4
+E4
+D4
+B3,40,1880
+G4
+G4
+F4
+D4
+E4,40,1880
+# "Bells on bob-tails ring, making spirits bright"
+G3
+E4
+D4
+C4
+G3,40,1880
+G3
+E4
+D4
+C4
+A3,40,1400
+A3
+# "What fun it is to ride and sing a sleighing song tonight! Oh..."
+A3
+F4
+E4
+D4
+G4
+G4
+G4
+G4
+A4
+G4
+F4
+D4
+C4,40,920
+G4,40,920
+
+# Chorus: "Jingle bells, jingle bells, jingle all the way"
+E4
+E4
+E4,40,920
+E4
+E4
+E4,40,920
+E4
+G4
+C4
+D4
+E4,40,1880
+# "Oh what fun it is to ride in a one-horse open sleigh, hey!"
+F4
+F4
+F4
+F4
+F4
+E4
+E4
+E4,20,220
+E4,20,220
+E4
+D4
+D4
+E4
+D4,40,920
+G4,40,920
+# "Jingle bells, jingle bells, jingle all the way"
+E4
+E4
+E4,40,920
+E4
+E4
+E4,40,920
+E4
+G4
+C4
+D4
+E4,40,1880
+# "Oh what fun it is to ride in a one-horse open sleigh!"
+F4
+F4
+F4
+F4
+F4
+E4
+E4
+E4,20,220
+E4,20,220
+G4
+G4
+F4
+D4
+C4,0,1920

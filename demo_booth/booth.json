@@ -1,0 +1,13 @@
+{
+  "_about": "Clips shown in the demo booth gallery. 'melody' is any file accepted by --melody-file. 'trim_finale' cuts the generic finale/coda after the melody. 'chorus_marker' is the first comment line of a section in a .notes file; its first note sets the 'chorus' cue (used for the Jingle Bells snow).",
+  "clips": [
+    { "key": "bach", "melody": "src/asa_35mm_of_music/melodies/bach_prelude.mid" },
+    {
+      "key": "jingle",
+      "melody": "demo_booth/melodies/jingle_bells_full.notes",
+      "trim_finale": true,
+      "chorus_marker": "# Chorus:"
+    },
+    { "key": "parade", "melody": "src/asa_35mm_of_music/melodies/pocket_parade.notes" }
+  ]
+}

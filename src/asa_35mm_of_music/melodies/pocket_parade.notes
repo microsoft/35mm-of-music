@@ -1,0 +1,76 @@
+# Pocket Parade: an original playful melody, 30.72 seconds at PlaybackSpeed 1.0.
+# First data line: default_pause_ms,default_duration_ms
+# default_pause_ms: silence after each note, in milliseconds.
+# default_duration_ms: how long each note plays, in milliseconds.
+50,430
+
+# Note rows: note[,pause_ms[,duration_ms]]
+# note: a standard piano key, such as C5, C#4 or A2.
+# pause_ms: optional override for silence after this note, in milliseconds.
+# duration_ms: optional override for this note's duration, in milliseconds.
+# Missing or empty overrides use the defaults above; pause_ms=0 removes the pause.
+C5
+E5
+G5
+E5
+D5
+F5
+A5
+F5
+E5,40,200
+G5,40,200
+C6
+B5
+A5
+G5,50,910
+E5
+D5
+C5
+D5
+E5
+G5
+A5
+G5,40,200
+E5,40,200
+F5
+D5
+E5
+G5
+B5
+G5
+C6,50,910
+G5,50,910
+A5
+C6
+E6
+C6
+B5
+G5
+D6
+B5
+A5,40,200
+G5,40,200
+F5
+A5
+C6
+B5,50,910
+G5
+E5
+C5
+E5
+G5
+C6
+D6,40,200
+C6,40,200
+B5,40,200
+A5,40,200
+G5
+E5
+F5
+A5
+D5
+G5
+E5
+D5
+# Final note: play C5 for 960 milliseconds with no trailing pause.
+C5,0,960

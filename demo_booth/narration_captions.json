@@ -1,0 +1,157 @@
+{
+  "_about": "Caption lines for the narrated film, timed relative to the start of each voiceover section (voiceover/dialogue_voiceover_config.py). scripts/build_demo_booth.py adds each section's start time in the film. Each line: [start_s, end_s, text]; use \\n for a line break.",
+  "sections": {
+    "1a_guide_intro": [
+      [
+        0.57,
+        2.1,
+        "What's this inside my ear?"
+      ],
+      [
+        2.25,
+        3.7,
+        "It looks like a snail."
+      ]
+    ],
+    "1b_scientist_unroll": [
+      [
+        0.0,
+        5.61,
+        "Deep inside your ear lies the cochlea —\na tiny, snail-shaped structure barely the size of a pea."
+      ],
+      [
+        6.37,
+        8.91,
+        "It's coiled two and three-quarter turns."
+      ],
+      [
+        9.51,
+        12.11,
+        "Let's uncoil it, and gently stretch it out."
+      ]
+    ],
+    "2_scientist_membrane": [
+      [
+        0.73,
+        3.81,
+        "Stretched out, it's just thirty-five millimeters long."
+      ],
+      [
+        4.46,
+        7.21,
+        "The thin flexible strip is the basilar membrane."
+      ],
+      [
+        7.82,
+        10.11,
+        "It vibrates in response to sound."
+      ],
+      [
+        10.65,
+        14.11,
+        "Low frequencies on the left,\nhigh frequencies on the right."
+      ]
+    ],
+    "3_guide_haircells_question": [
+      [
+        -0.0,
+        2.62,
+        "And those tiny things appearing on the membrane?"
+      ]
+    ],
+    "4_scientist_haircells": [
+      [
+        -0.0,
+        1.93,
+        "Those are hair cells!"
+      ],
+      [
+        2.43,
+        7.73,
+        "Thousands of them, converting sound vibrations\ninto electrical signals your brain can understand."
+      ]
+    ],
+    "5_guide_transition": [
+      [
+        0.0,
+        1.84,
+        "Can we see it in action?"
+      ]
+    ],
+    "6_scientist_piano": [
+      [
+        0.0,
+        2.37,
+        "Watch how the membrane responds."
+      ],
+      [
+        2.81,
+        6.07,
+        "A tall peak for each note, right at its matching position."
+      ],
+      [
+        6.54,
+        9.77,
+        "And the shape changes with both frequency and loudness."
+      ]
+    ],
+    "7a_guide_reacting_tuning_curves": [
+      [
+        0.0,
+        5.24,
+        "Wow! So the cochlea is performing\na complex acoustic analysis in real time!"
+      ]
+    ],
+    "7b_guide_ghost_peak": [
+      [
+        0.0,
+        1.9,
+        "Wait — what's that third peak?"
+      ],
+      [
+        2.12,
+        3.3,
+        "The teal-colored one!"
+      ]
+    ],
+    "7c_scientist_dpoae_explain_alternate": [
+      [
+        -0.0,
+        6.52,
+        "Surprise! When two tones at nearby frequencies\nare played together, something unexpected happens."
+      ],
+      [
+        7.02,
+        9.77,
+        "The cochlea generates a distortion product —"
+      ],
+      [
+        9.99,
+        11.92,
+        "a new tone, at 2f₁ − f₂."
+      ],
+      [
+        12.44,
+        15.37,
+        "Remarkably, this faint tone travels back out of the ear,"
+      ],
+      [
+        15.43,
+        18.32,
+        "and doctors can use it to screen newborn hearing."
+      ]
+    ],
+    "8_guide_lets_dance": [
+      [
+        0.45,
+        1.92,
+        "Well! Enough theory!"
+      ],
+      [
+        2.07,
+        5.22,
+        "Let's turn up the music and watch the cochlea dance!"
+      ]
+    ]
+  }
+}
